@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prajwal is a professional freelance web designer specializing in modern, mobile-friendly websites for small businesses, startups, and local shops. Expert in React and UI/UX.">
+    <meta name="keywords" content="freelance web designer, react developer, small business websites, portfolio, UI/UX design, mobile friendly websites, affordable web design">
+    <meta name="author" content="Prajwal">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/favicon-B04s16RW.png">
+    <link rel="apple-touch-icon" href="/assets/favicon-B04s16RW.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://prajwal.dev/">
+    <meta property="og:title" content="Prajwal | Creative Web Designer & Developer">
+    <meta property="og:description" content="Need a modern website? I build fast, responsive, and beautiful websites for small businesses and creative agencies.">
+    <meta property="og:image" content="https://picsum.photos/1200/630?random=1">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://prajwal.dev/">
+    <meta property="twitter:title" content="Prajwal | Creative Web Designer & Developer">
+    <meta property="twitter:description" content="Need a modern website? I build fast, responsive, and beautiful websites for small businesses and creative agencies.">
+    <meta property="twitter:image" content="https://picsum.photos/1200/630?random=1">
+
+    <title>PRAJWAL | CREATIVE DEV - Freelance Web Designer</title>
+    <link rel="canonical" href="https://prajwal.dev/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Prajwal",
+      "url": "https://prajwal.dev",
+      "jobTitle": "Freelance Web Designer",
+      "description": "Professional web designer specializing in modern, mobile-friendly websites for small businesses.",
+      "knowsAbout": ["Web Design", "React", "UI/UX", "SEO", "Small Business Websites"],
+      "image": "https://picsum.photos/400/400?random=5",
+      "sameAs": [
+        "https://wa.me/918482861332"
+      ]
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-bg': '#050505',
+                        'brand-cyan': '#00f2ff',
+                        'brand-magenta': '#ff00ea',
+                        'brand-yellow': '#fff200',
+                        'brand-white': '#f4f4f4',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(-8deg)' },
+                            '50%': { transform: 'translateY(-20px) rotate(-6deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        body {
+            background-color: #050505;
+            color: #f4f4f4;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        @media (min-width: 768px) {
+            body {
+                cursor: none;
+            }
+            /* Only show noise overlay on desktop to save mobile resources */
+            .noise-overlay {
+                position: fixed;
+                top: 0; left: 0;
+                width: 100%; height: 100%;
+                background-image: var(--grain);
+                opacity: 0.03;
+                pointer-events: none;
+                z-index: 50;
+            }
+        }
+        /* Mobile fallback - hidden by default unless in media query */
+        .noise-overlay {
+            display: none;
+        }
+        
+        ::selection {
+            background: #ff00ea;
+            color: #fff;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1a1a1a;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00f2ff;
+        }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.26.1"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-BNdiisNi.js"></script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
